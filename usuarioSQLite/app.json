@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "router",
-    "slug": "router",
+    "name": "Registro Local",
+    "slug": "registro-local",
     "scheme": "router",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -12,20 +12,39 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#11243A",
         "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.emigb.usuariosqlite"
     },
     "plugins": [
       "expo-router",
       "expo-status-bar",
-      "expo-sqlite"
+      "expo-sqlite",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#11243A"
+        }
+      ]
     ],
     "platforms": [
       "android",
       "ios"
-    ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "21e785f7-eb6f-4f23-8302-5cec9554c48a"
+      }
+    }
   }
 }
